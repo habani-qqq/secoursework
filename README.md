@@ -10,7 +10,7 @@ GitHub repository for the Group 05 AutoCare coursework.
 | 20221802032 | AutoCare-Workshop; AutoCare-Inventory |
 | 202318020116 | AutoCare-ServiceDesk |
 
-The 2026–2027 specification describes a four-member team. Group 05 has three registered students; 20221802032 covers two subsystems.
+The coursework was completed collaboratively by the three Group 05 students: 202318020104, 20221802032 and 202318020116. Student 20221802032 additionally covered AutoCare-Workshop and AutoCare-Inventory. The 2026–2027 specification describes a four-member team; Group 05 has three registered students.
 
 ## Submission files
 
