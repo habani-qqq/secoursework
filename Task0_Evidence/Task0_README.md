@@ -13,6 +13,17 @@ The project repository is:
 
 https://github.com/habani-qqq/secoursework
 
-## AI declaration
+## AI Declaration Section
 
-Generative AI tools were used to help draft and format the Task 0 management scheme and weekly records. The team checked the records against its project information and remains responsible for their accuracy.
+We have utilised  the use of AI tool(s) in this assessment.
+
+We have used the following AI tool(s): please provide the name of the AI tool(s) you have used and provide the exact prompt(s) you provided in
+
+| AI Tool | Prompt |
+|---|---|
+| Doubao, DeepSeek | We used them to translate documents and create diagrams for this assignment. |
+
+**Important Notes:**
+
+- If the declaration has not been made, and your tutors suspect use of AI, you will be called into do an oral presentation and it will be considered academic misconduct if you fail the oral presentation. You must also declare the use of translation software.
+- Full disclosure will not result in an academic penalty or a lower score, so please be honest and fill in the declaration when submitting your assignment(s).
