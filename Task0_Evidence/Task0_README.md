@@ -11,6 +11,6 @@ The meeting records use the weekly Wednesday 15:00–16:00 cadence and the dates
 
 The course specification requires a GitHub repository. The current project repository is:
 
-https://gitee.com/Vergi/se-coursework
+https://github.com/habani-qqq/secoursework
 
-A GitHub mirror should also be created if the module team enforces the platform requirement.
+The GitHub repository is the project record.
