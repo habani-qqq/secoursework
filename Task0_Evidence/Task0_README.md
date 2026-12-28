@@ -13,4 +13,8 @@ The course specification requires a GitHub repository. The current project repos
 
 https://github.com/habani-qqq/secoursework
 
-The GitHub repository is the project record.
+A GitHub mirror should also be created if the module team enforces the platform requirement.
+
+## AI declaration
+
+Generative AI tools were used to help draft and format the Task 0 management scheme and the weekly records. The team checked the records against its project information and remains responsible for their accuracy.
