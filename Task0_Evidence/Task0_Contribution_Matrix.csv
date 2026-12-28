@@ -1,0 +1,6 @@
+Student ID,Subsystem,Main responsibilities
+202318020104,AutoCare-Owner,"Use case, activity, architecture, class, sequence, tests; project coordination and integration"
+20221802032,AutoCare-Workshop,"Use case, activity, architecture, class, sequence, tests; configuration/version management"
+20221802032,AutoCare-Inventory,"Use case, activity, architecture, class, sequence, tests; repository evidence"
+202318020116,AutoCare-ServiceDesk,"Use case, activity, architecture, class, sequence, tests; quality and traceability review"
+All,Integration,"TeamPart, cross-subsystem interface reconciliation, final review and submission"

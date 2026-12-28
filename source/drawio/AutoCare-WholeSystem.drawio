@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="drawio" agent="AutoCare coursework" version="24.0.0" type="device" name="AutoCare-WholeSystem">
+  <diagram id="whole" name="Task 2(b) AutoCare 整体组件图 / Whole-System Component Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1020" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="&lt;b&gt;AutoCare Platform&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCFCFD;strokeColor=#94A3B8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="20" width="1640" height="940" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Owner&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px'&gt;Account · Vehicle · Booking&lt;br&gt;Tracking · Payment · Notification&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="360" y="370" width="360" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="desk" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-ServiceDesk&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px'&gt;Appointment · Scheduling&lt;br&gt;Assignment · Communication&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="900" y="70" width="480" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="workshop" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Workshop&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px'&gt;Task · Repair Job&lt;br&gt;Parts Request · Work Record&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="370" width="500" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="inventory" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Inventory&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px'&gt;Catalogue · Parts Request&lt;br&gt;Stock Ledger · Orders · Pricing&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="900" y="730" width="480" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="paygw" value="«external system»&lt;br&gt;&lt;b&gt;Payment Gateway&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;card authorisation&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="msg" value="«external system»&lt;br&gt;&lt;b&gt;Messaging Gateway&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;email / SMS / push&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="610" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="desk-owner" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="desk" target="owner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="250" />
+              <mxPoint x="950" y="290" />
+              <mxPoint x="680" y="290" />
+              <mxPoint x="680" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="owner-desk" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="owner" target="desk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="340" />
+              <mxPoint x="680" y="320" />
+              <mxPoint x="980" y="320" />
+              <mxPoint x="980" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workshop-owner" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="workshop" target="owner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1430" y="480" />
+              <mxPoint x="700" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inventory-owner" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="inventory" target="owner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="730" />
+              <mxPoint x="930" y="670" />
+              <mxPoint x="680" y="670" />
+              <mxPoint x="680" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workshop-desk" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="workshop" target="desk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1480" y="370" />
+              <mxPoint x="1480" y="330" />
+              <mxPoint x="1300" y="330" />
+              <mxPoint x="1300" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inventory-workshop" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="inventory" target="workshop">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1380" y="830" />
+              <mxPoint x="1430" y="830" />
+              <mxPoint x="1430" y="570" />
+              <mxPoint x="1480" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="paygw-owner" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="paygw" target="owner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="300" />
+              <mxPoint x="320" y="300" />
+              <mxPoint x="320" y="450" />
+              <mxPoint x="360" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-owner" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=oval;startFill=1;startSize=10;endArrow=halfCircle;endFill=0;endSize=14;strokeColor=#1D4ED8;strokeWidth=1.4;fontSize=10;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="msg" target="owner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="660" />
+              <mxPoint x="320" y="660" />
+              <mxPoint x="320" y="560" />
+              <mxPoint x="360" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-sd" value="«interface» IServiceDeskBooking" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="720" y="255" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-ns" value="«interface» INotificationSink" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="720" y="300" width="320" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-repair" value="«interface set» IRepairStatus / IRepairEvents / IWorkOrderCharges" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="740" y="450" width="570" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-parts" value="«interface» IPartsPricing" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="790" y="640" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-assign" value="«interface» IWorkshopAssignments" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="292" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-inv" value="«interface» IInventoryParts" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="760" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-pay" value="«interface» IPaymentGateway" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="290" y="278" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-msg" value="«interface» IMessageGateway" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#1D4ED8;spacingLeft=2;" vertex="1" parent="1">
+          <mxGeometry x="290" y="610" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Task 2(b) team view: the four subsystem architectures are assembled without duplicating services. Each subsystem component contains the microservices named in its sub-label. Lollipops mark provided interfaces and sockets mark required interfaces; Table 3 lists every team connector, including event contracts and parameters." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="960" width="1640" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

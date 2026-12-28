@@ -1,0 +1,941 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="drawio" agent="AutoCare coursework" version="24.0.0" type="device" name="AutoCare-Inventory">
+  <diagram id="inv-uc" name="Task 1(a) Inventory 用例图 / Use Case Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="&lt;b&gt;AutoCare-Inventory Subsystem&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCFCFD;strokeColor=#94A3B8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="60" width="950" height="960" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="Parts Supplier&lt;br&gt;&lt;font style='font-size:9px'&gt;primary actor&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1;fillColor=#FFFFFF;strokeColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="160" y="430" width="70" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-login" value="Log In&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-5&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="110" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-inv" value="Manage Inventory&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-1&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="210" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-process" value="Process Parts Requests&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-2&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="310" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-stock" value="Update Stock Levels&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-3&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="410" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-orders" value="Manage Supplier Orders&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-4&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="510" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-alerts" value="View Low-Stock Alerts&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-1&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="610" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-logout" value="Log Out&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-PS-5&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="710" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-check" value="Check Stock Availability&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="940" y="313" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-ledger" value="Update Stock Ledger&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="940" y="413" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-login" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-inv" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-inv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-process" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-process">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-stock" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-orders" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-alerts" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-alerts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-logout" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-ws-uc-process" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="ws" target="uc-process">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-ws-uc-check" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="ws" target="uc-check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sup-uc-orders" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="sup" target="uc-orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-uc-process-uc-check" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#B45309;fontColor=#B45309;fontSize=11;strokeWidth=1.3;" edge="1" parent="1" source="uc-process" target="uc-check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-uc-process-uc-ledger" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#B45309;fontColor=#B45309;fontSize=11;strokeWidth=1.3;" edge="1" parent="1" source="uc-process" target="uc-ledger">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" value="Workshop&lt;br&gt;&lt;font style='font-size:9px'&gt;«subsystem» AutoCare-Workshop&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1;fillColor=#FFFFFF;strokeColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="180" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="sup" value="External Supplier&lt;br&gt;&lt;font style='font-size:9px'&gt;«external system» supplier portal&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1;fillColor=#FFFFFF;strokeColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="500" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="All use cases require a parts-supplier session (FR-PS-5). Process Parts Requests includes Check Stock Availability and Update Stock Ledger." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="355" y="885" width="520" height="85" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inv-act" name="Task 1(b) Inventory 活动图 / Activity Diagram - Process Parts Request">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane-sup" value="Parts Supplier" style="swimlane;horizontal=0;startSize=46;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="1570" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-inv" value="AutoCare-Inventory : Parts Request Service" style="swimlane;horizontal=0;startSize=46;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="1570" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-ws" value="AutoCare-Workshop : Parts Request Service" style="swimlane;horizontal=0;startSize=46;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="600" width="1570" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;html=1;aspect=fixed;fillColor=#111827;strokeColor=#111827;" vertex="1" parent="lane-ws">
+          <mxGeometry x="50" y="50" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="a0" value="Submit parts request" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-ws">
+          <mxGeometry x="110" y="50" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" value="Receive issued parts&lt;br&gt;and attach to job" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-ws">
+          <mxGeometry x="1310" y="50" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="Open pending&lt;br&gt;parts request" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-sup">
+          <mxGeometry x="110" y="50" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Review stock result" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-sup">
+          <mxGeometry x="660" y="50" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Confirm issue" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-sup">
+          <mxGeometry x="960" y="50" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="View completion" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-sup">
+          <mxGeometry x="1310" y="50" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="final" value="" style="ellipse;html=1;aspect=fixed;fillColor=#111827;strokeColor=#111827;" vertex="1" parent="lane-sup">
+          <mxGeometry x="1540" y="70" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="Validate request" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-inv">
+          <mxGeometry x="110" y="50" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="Valid?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;fontSize=11;fontColor=#92400E;" vertex="1" parent="lane-inv">
+          <mxGeometry x="410" y="50" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="Show validation error" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FEF2F2;strokeColor=#B91C1C;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-inv">
+          <mxGeometry x="110" y="170" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" value="Check stock" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-inv">
+          <mxGeometry x="560" y="50" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="All&lt;br&gt;available?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;fontSize=11;fontColor=#92400E;" vertex="1" parent="lane-inv">
+          <mxGeometry x="810" y="50" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" value="Return shortage" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FEF2F2;strokeColor=#B91C1C;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-inv">
+          <mxGeometry x="960" y="170" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" value="Reserve stock" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-inv">
+          <mxGeometry x="960" y="50" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" value="Issue parts and&lt;br&gt;update ledger" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-inv">
+          <mxGeometry x="1210" y="50" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-req" value="&lt;u&gt;PartsRequest&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;jobId, lines[], quantities&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-ws">
+          <mxGeometry x="410" y="160" width="240" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-check" value="&lt;u&gt;StockCheck&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;partNumber, quantity&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-inv">
+          <mxGeometry x="560" y="230" width="220" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-avail" value="&lt;u&gt;StockAvailability&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;available | shortage&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-inv">
+          <mxGeometry x="960" y="230" width="230" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-issue" value="&lt;u&gt;PartsIssue&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;issuedLines[], stockVersion&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-inv">
+          <mxGeometry x="1210" y="230" width="230" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="start" target="a0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a0" target="ob-req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-req" target="a5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a5" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="[invalid]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d1" target="a6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a6" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="[valid]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d1" target="a7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a7" target="ob-check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-check" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="[shortage]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d2" target="a8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a8" target="ob-avail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="[available]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d2" target="a9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a9" target="ob-avail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-avail" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a3" target="a10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a10" target="ob-issue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-issue" target="a12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a12" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a4" target="final">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Precondition: a parts supplier is authenticated (FR-PS-5) and a parts request exists. Stock is reserved only after the supplier confirms; the stock ledger is updated atomically with the issue." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="80" y="900" width="1450" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inv-comp" name="Task 2(a) Inventory 组件依赖图 / Component Dependency Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="&lt;b&gt;AutoCare-Inventory Subsystem&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCFCFD;strokeColor=#94A3B8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="1110" height="930" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="«client»&lt;br&gt;&lt;b&gt;Supplier Client&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;inventory console&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="70" y="90" width="220" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="gw" value="«api gateway»&lt;br&gt;&lt;b&gt;Inventory API Gateway&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;HTTPS / JSON / JWT&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="90" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="account" value="«microservice»&lt;br&gt;&lt;b&gt;Supplier Account Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;login / session / profile&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="300" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogue" value="«microservice»&lt;br&gt;&lt;b&gt;Inventory Catalogue Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;parts / stock levels&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="parts" value="«microservice»&lt;br&gt;&lt;b&gt;Parts Request Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;requests / reservations&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="740" y="300" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger" value="«microservice»&lt;br&gt;&lt;b&gt;Stock Ledger Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;movements / adjustments&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="530" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" value="«microservice»&lt;br&gt;&lt;b&gt;Supplier Order Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;purchase orders&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="400" y="530" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pricing" value="«microservice»&lt;br&gt;&lt;b&gt;Parts Pricing Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;prices / price versions&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="740" y="530" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Workshop&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;parts requests / jobs&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="240" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Owner&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;payment / parts charges&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="500" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="sup" value="«external system»&lt;br&gt;&lt;b&gt;External Supplier&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;catalogue / deliveries&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="760" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="c-portal" value="«use» IPortal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="client" target="gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-account" value="«use» ISupplierAccount" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="account">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-cat" value="«use» IInventoryCatalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="catalogue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-parts" value="«use» IPartsRequests" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="parts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-ledger" value="«use» IStockLedger" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="ledger">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-orders" value="«use» ISupplierOrders" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-pricing" value="«use» IPartsPricing" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="pricing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-ws" value="«use» IPartsRequests" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ws" target="parts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-wse" value="«subscribe» IPartsRequestEvents" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ws" target="parts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-owner" value="«use» IPartsPricing" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="owner" target="pricing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-sup" value="«use» ISupplierGateway" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="orders" target="sup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-ledger" value="«use» IStockLedger" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="parts" target="ledger">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-cat" value="«use» IInventoryCatalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="parts" target="catalogue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-price" value="«use» IInventoryCatalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pricing" target="catalogue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Inventory is the parts and stock system of record. It exposes IPartsRequests to the workshop and IPartsPricing to the owner payment service, and uses an external supplier gateway for purchase orders." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="360" y="900" width="560" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="AutoCare-Inventory-ucdoc" name="Task 1(a) Inventory 用例目录 / Use Case Catalogue">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1230" pageHeight="448" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;AutoCare-Inventory - Use Case Catalogue&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-30" value="&lt;b&gt;ID&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-90" value="&lt;b&gt;Use case&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="90" y="60" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-240" value="&lt;b&gt;Actor&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="240" y="60" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-390" value="&lt;b&gt;Goal and observable result&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="390" y="60" width="700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-1090" value="&lt;b&gt;Requirement&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="60" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c0" value="UC-I1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="90" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c1" value="Log In" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="90" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="90" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c3" value="Authenticate the supplier user and bind the session to supplierId." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="90" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c4" value="FR-PS-5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="90" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c0" value="UC-I2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="124" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Manage Inventory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="124" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="124" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="Maintain the parts catalogue, stock levels, locations and reorder thresholds." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="124" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c4" value="FR-PS-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="124" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c0" value="UC-I3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Process Parts Requests" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="158" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="158" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Review workshop requests, check stock, reserve/issue parts and update the stock ledger." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="158" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c4" value="FR-PS-2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="158" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c0" value="UC-I4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="192" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Update Stock Levels" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="192" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="192" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Record stock receipts, adjustments and cycle-count corrections." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="192" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c4" value="FR-PS-3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="192" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c0" value="UC-I5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="226" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Manage Supplier Orders" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="226" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="226" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="Place, track and receive purchase orders with external suppliers." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="226" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c4" value="FR-PS-4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="226" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c0" value="UC-I6" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="260" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c1" value="View Low-Stock Alerts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="260" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="260" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c3" value="View parts below reorder threshold and create replenishment orders." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="260" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c4" value="FR-PS-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="260" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c0" value="UC-I7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="294" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c1" value="Log Out" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="294" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c2" value="Parts Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="294" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c3" value="Revoke the supplier session." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="294" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c4" value="FR-PS-5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="294" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c0" value="UC-I8" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="328" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c1" value="Check Stock Availability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="328" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c2" value="Inventory (included)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="328" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c3" value="Reusable sub-goal: check stock for requested part numbers and quantities." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="328" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c4" value="FR-PS-2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="328" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c0" value="UC-I9" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="362" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c1" value="Update Stock Ledger" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="362" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c2" value="Inventory (included)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="362" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c3" value="Reusable sub-goal: append an immutable stock movement and update the balance." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="362" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c4" value="FR-PS-3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="362" width="110" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="AutoCare-Inventory-ifdoc" name="Task 2(a) Inventory 接口说明 / Interface Specification">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1430" pageHeight="414" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;AutoCare-Inventory - Interface Specification&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-30" value="&lt;b&gt;Interface&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-150" value="&lt;b&gt;Provider → Consumer&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="150" y="60" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-350" value="&lt;b&gt;Methods and parameters&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="350" y="60" width="620" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-970" value="&lt;b&gt;Semantics / returns / errors&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="970" y="60" width="430" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c0" value="IPortal" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="90" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c1" value="Inventory API Gateway → Supplier Client" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="90" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c2" value="login(credentials)&lt;br&gt;getStock(partNumber)&lt;br&gt;processPartsRequest(requestId, decision)&lt;br&gt;createSupplierOrder(order)&lt;br&gt;getLowStockAlerts()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="90" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c3" value="Single supplier-facing facade; validates JWT and injects supplierId." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="90" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c0" value="ISupplierAccount" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="124" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Supplier Account Service → Gateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="124" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="login(credentials): AuthSession&lt;br&gt;logout(token): void&lt;br&gt;validateToken(token): TokenClaims&lt;br&gt;getProfile(supplierId): SupplierProfile" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="124" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="Supplier identity and session contract." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="124" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c0" value="IInventoryCatalogue" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Inventory Catalogue Service → Gateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="158" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="getPart(partNumber): Part&lt;br&gt;listParts(filter): Part[]&lt;br&gt;upsertPart(part: PartInput): Part&lt;br&gt;getStockLevel(partNumber): StockLevel&lt;br&gt;getLowStockAlerts(): Part[]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="158" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Parts master and stock levels. PartInput = partNumber, description, category, unit, reorderPoint, location." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="158" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c0" value="IPartsRequests" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="192" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Parts Request Service → Gateway / Workshop" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="192" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="createRequest(request: PartsRequestInput): PartsRequest&lt;br&gt;getRequest(requestId): PartsRequestStatus&lt;br&gt;processRequest(requestId, decision: RequestDecision): PartsIssue&lt;br&gt;cancelRequest(requestId): void" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="192" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Workshop-facing request contract. RequestDecision = issueAll | issuePartial | reject, with line decisions." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="192" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c0" value="IStockLedger" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="226" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Stock Ledger Service → Gateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="226" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="recordMovement(movement: StockMovement): StockBalance&lt;br&gt;getBalance(partNumber): StockBalance&lt;br&gt;getHistory(partNumber, from, to): StockMovement[]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="226" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="Immutable stock movement ledger. StockMovement = partNumber, quantity, type (RECEIPT/ISSUE/ADJUST), reference, occurredAt." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="226" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c0" value="ISupplierOrders" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="260" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c1" value="Supplier Order Service → Gateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="260" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c2" value="createOrder(order: SupplierOrderInput): SupplierOrder&lt;br&gt;getOrder(orderId): SupplierOrder&lt;br&gt;receiveOrder(orderId, lines): SupplierOrder&lt;br&gt;listOpenOrders(): SupplierOrder[]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="260" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c3" value="Purchase order lifecycle for external suppliers." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="260" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c0" value="IPartsPricing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="294" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c1" value="Parts Pricing Service → Gateway / Owner Payment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="294" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c2" value="getPartsCharges(appointmentId): PartsCharges&lt;br&gt;getPartPrice(partNumber, quantity): Money&lt;br&gt;getPriceVersion(): String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="294" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c3" value="Price contract consumed by Owner Payment. PartsCharges = lines[], currency, priceVersion." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="294" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c0" value="IPartsRequestEvents / ISupplierGateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="328" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c1" value="Inventory → Workshop / External Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="328" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c2" value="subscribe(topic, consumerGroup, handler): Subscription&lt;br&gt;submitOrder(order): SupplierAck&lt;br&gt;getDeliveryStatus(orderId): DeliveryStatus" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="328" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c3" value="IPartsRequestEvents publishes PartsIssued/PartsRejected to Workshop; ISupplierGateway is required from the external supplier portal." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="328" width="430" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inventory-class" name="Task 3(a) Inventory 类图 / Class Diagram - Parts Request Service">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="prs" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="430" width="700" height="223" as="geometry" />
+        </mxCell>
+        <mxCell id="prs-title" value="&lt;b&gt;PartsRequestService&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="prs">
+          <mxGeometry x="0" y="0" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="prs-attrs" value="- requests: PartsRequestRepository&lt;br&gt;- catalogue: InventoryCatalogueGateway&lt;br&gt;- ledger: StockLedgerGateway&lt;br&gt;- events: PartsRequestEventPublisher&lt;br&gt;- clock: Clock" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="prs">
+          <mxGeometry x="0" y="34" width="700" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="prs-methods" value="+ createRequest(input: PartsRequestInput): PartsRequest&lt;br&gt;+ getRequest(requestId: RequestId): PartsRequest&lt;br&gt;+ processRequest(requestId: RequestId, decision: RequestDecision): PartsIssue&lt;br&gt;+ cancelRequest(requestId: RequestId): void&lt;br&gt;+ listPending(): List&lt;PartsRequest&gt;&lt;br&gt;+ checkStock(requestId: RequestId): List&lt;StockAvailability&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="prs">
+          <mxGeometry x="0" y="121" width="700" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="request" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="40" width="640" height="268" as="geometry" />
+        </mxCell>
+        <mxCell id="request-title" value="&lt;b&gt;PartsRequest&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="request">
+          <mxGeometry x="0" y="0" width="640" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="request-attrs" value="- requestId: RequestId&lt;br&gt;- workshopJobId: JobId&lt;br&gt;- status: PartsRequestStatus&lt;br&gt;- lines: List&lt;PartsRequestLine&gt;&lt;br&gt;- createdAt: Instant&lt;br&gt;- updatedAt: Instant&lt;br&gt;- version: int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="request">
+          <mxGeometry x="0" y="34" width="640" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="request-methods" value="+ validate(): void&lt;br&gt;+ addLine(line: PartsRequestLine): void&lt;br&gt;+ reserve(): void&lt;br&gt;+ issue(decision: RequestDecision): PartsIssue&lt;br&gt;+ reject(reason: String): void&lt;br&gt;+ cancel(): void&lt;br&gt;+ totalRequested(): int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="request">
+          <mxGeometry x="0" y="151" width="640" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="line" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1660" y="700" width="520" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="line-title" value="&lt;b&gt;PartsRequestLine&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="line">
+          <mxGeometry x="0" y="0" width="520" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="line-attrs" value="- lineId: LineId&lt;br&gt;- partNumber: PartNumber&lt;br&gt;- description: String&lt;br&gt;- requestedQty: int&lt;br&gt;- issuedQty: int&lt;br&gt;- lineDecision: RequestLineDecision" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="line">
+          <mxGeometry x="0" y="34" width="520" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="line-methods" value="+ validate(): void&lt;br&gt;+ remaining(): int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="line">
+          <mxGeometry x="0" y="136" width="520" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1660" y="400" width="520" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-title" value="&lt;b&gt;RequestDecision&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="decision">
+          <mxGeometry x="0" y="0" width="520" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-attrs" value="- decisions: Map&lt;PartNumber, RequestLineDecision&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="decision">
+          <mxGeometry x="0" y="34" width="520" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-methods" value="+ validate(): void&lt;br&gt;+ isReject(): boolean&lt;br&gt;+ hasPartial(): boolean" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="decision">
+          <mxGeometry x="0" y="61" width="520" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="issue" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1660" y="1000" width="520" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-title" value="&lt;b&gt;PartsIssue&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="issue">
+          <mxGeometry x="0" y="0" width="520" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-attrs" value="- issueId: IssueId&lt;br&gt;- requestId: RequestId&lt;br&gt;- issuedLines: List&lt;IssuedLine&gt;&lt;br&gt;- stockVersion: long&lt;br&gt;- issuedAt: Instant" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="issue">
+          <mxGeometry x="0" y="34" width="520" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-methods" value="+ summary(): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="issue">
+          <mxGeometry x="0" y="121" width="520" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="event" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1660" y="1280" width="520" height="163" as="geometry" />
+        </mxCell>
+        <mxCell id="event-title" value="&lt;b&gt;PartsRequestEvent&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="event">
+          <mxGeometry x="0" y="0" width="520" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="event-attrs" value="- eventId: EventId&lt;br&gt;- requestId: RequestId&lt;br&gt;- type: String&lt;br&gt;- issuedLines: List&lt;IssuedLine&gt;&lt;br&gt;- occurredAt: Instant" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="event">
+          <mxGeometry x="0" y="34" width="520" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="event-methods" value="+ payload(): Map&lt;String,Object&gt;&lt;br&gt;+ eventType(): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="event">
+          <mxGeometry x="0" y="121" width="520" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="540" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="repo-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;PartsRequestRepository&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="repo">
+          <mxGeometry x="0" y="0" width="540" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="repo-methods" value="+ findById(requestId: RequestId): Optional&lt;PartsRequest&gt;&lt;br&gt;+ save(request: PartsRequest): void&lt;br&gt;+ findByJob(jobId: JobId): List&lt;PartsRequest&gt;&lt;br&gt;+ listPending(): List&lt;PartsRequest&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="repo">
+          <mxGeometry x="0" y="46" width="540" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogue" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="560" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogue-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;InventoryCatalogueGateway&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="catalogue">
+          <mxGeometry x="0" y="0" width="560" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogue-methods" value="+ getPart(partNumber: PartNumber): Part&lt;br&gt;+ getStockLevel(partNumber: PartNumber): StockLevel" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="catalogue">
+          <mxGeometry x="0" y="46" width="560" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="540" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;StockLedgerGateway&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="ledger">
+          <mxGeometry x="0" y="0" width="540" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-methods" value="+ recordMovement(movement: StockMovement): StockBalance&lt;br&gt;+ getBalance(partNumber: PartNumber): StockBalance" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="ledger">
+          <mxGeometry x="0" y="46" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1000" width="560" height="73" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;PartsRequestEventPublisher&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="pub">
+          <mxGeometry x="0" y="0" width="560" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-methods" value="+ publish(topic: String, event: PartsRequestEvent): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="pub">
+          <mxGeometry x="0" y="46" width="560" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="stock" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1320" width="520" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="stock-title" value="&lt;b&gt;StockAvailability&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="stock">
+          <mxGeometry x="0" y="0" width="520" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="stock-attrs" value="- partNumber: PartNumber&lt;br&gt;- requested: int&lt;br&gt;- available: int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="stock">
+          <mxGeometry x="0" y="34" width="520" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="stock-methods" value="+ sufficient(): boolean" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="stock">
+          <mxGeometry x="0" y="91" width="520" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="status" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="1550" width="430" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="status-title" value="&lt;i&gt;&amp;#171;enumeration&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;PartsRequestStatus&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="status">
+          <mxGeometry x="0" y="0" width="430" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="status-values" value="REQUESTED&lt;br&gt;RESERVED&lt;br&gt;PARTIALLY_ISSUED&lt;br&gt;ISSUED&lt;br&gt;REJECTED&lt;br&gt;CANCELLED" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FEFCE8;strokeColor=#A16207;" vertex="1" parent="status">
+          <mxGeometry x="0" y="46" width="430" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ldecision" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2220" y="1550" width="250" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="ldecision-title" value="&lt;i&gt;&amp;#171;enumeration&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;RequestLineDecision&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="ldecision">
+          <mxGeometry x="0" y="0" width="250" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ldecision-values" value="ISSUE&lt;br&gt;PARTIAL&lt;br&gt;REJECT" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FEFCE8;strokeColor=#A16207;" vertex="1" parent="ldecision">
+          <mxGeometry x="0" y="46" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="i-svc-repo" value="requests 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-svc-cat" value="catalogue 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="catalogue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-svc-ledger" value="ledger 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="ledger">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-svc-pub" value="events 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="pub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-svc-request" value="processes 1 → *" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-repo-request" value="stores 1 → *" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="repo" target="request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-request-status" value="status 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="request" target="status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-request-line" value="lines 1 → *" style="startArrow=diamond;startFill=1;startSize=12;endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="request" target="line">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-line-decision" value="decision 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="line" target="ldecision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-decision" value="«uses»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-issue" value="«returns»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="issue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-stock" value="«uses»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-request" value="«uses»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="prs" target="request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-request-decision" value="«evaluates»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="request" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-issue-line" value="«snapshots»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="issue" target="line">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-event-issue" value="«describes»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="event" target="issue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-decision-ldecision" value="«uses»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="decision" target="ldecision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="PartsRequestService implements IPartsRequests (Section 4.5.5). PartsRequest is the aggregate root, PartsRequestLine is an entity owned by it, and PartsIssue, RequestDecision, StockAvailability and PartsRequestEvent are value objects. The supplier role decides; Inventory remains the stock and ledger owner." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1690" width="2400" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inventory-seq" name="Task 3(b) Inventory 序列图 / Sequence Diagram - Process Parts Request">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" value=":Supplier Client" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="40" width="180" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="svc" value=":PartsRequestService" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="270" y="40" width="180" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value=":PartsRequestRepository" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="40" width="180" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogue" value=":InventoryCatalogueGateway" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="830" y="40" width="180" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger" value=":StockLedgerGateway" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="40" width="180" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" value=":PartsRequestEventPublisher" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="40" width="180" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="ia-svc" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="354" y="150" width="12" height="890" as="geometry" />
+        </mxCell>
+        <mxCell id="ia-repo" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="634" y="190" width="12" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ia-cat" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="914" y="350" width="12" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ia-ledger" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="1194" y="610" width="12" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ia-pub" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="1474" y="720" width="12" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="if-open" value="alt [request already processed]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=200;height=34;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=3;fillColor=none;strokeColor=#1D4ED8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="230" width="1730" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="if-open-sep" value="" style="shape=line;strokeWidth=1;strokeColor=#94A3B8;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="295" as="sourcePoint" />
+            <mxPoint x="1750" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ig-open" value="[open request]" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontColor=#1D4ED8;" vertex="1" parent="1">
+          <mxGeometry x="35" y="301" width="360" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="if-lines" value="loop [for each requested line]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=170;height=32;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=3;fillColor=none;strokeColor=#B45309;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="1690" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="if-reject" value="alt [decision = reject]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=200;height=34;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=3;fillColor=none;strokeColor=#1D4ED8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="45" y="470" width="1680" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="if-reject-sep" value="" style="shape=line;strokeWidth=1;strokeColor=#94A3B8;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="560" as="sourcePoint" />
+            <mxPoint x="1725" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ig-accept" value="[decision = issue or partial]" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontColor=#1D4ED8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="566" width="360" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="im-process" value="processRequest(requestId, decision)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="88" y="140" as="sourcePoint" />
+            <mxPoint x="352" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-find" value="findById(requestId)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="175" as="sourcePoint" />
+            <mxPoint x="632" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-find-ret" value="Optional&lt;PartsRequest&gt;" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="205" as="sourcePoint" />
+            <mxPoint x="352" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-closed" value="REQUEST_ALREADY_ISSUED" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="265" as="sourcePoint" />
+            <mxPoint x="88" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-stock" value="getStockLevel(partNumber)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="370" as="sourcePoint" />
+            <mxPoint x="912" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-stock-ret" value="StockLevel" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="928" y="400" as="sourcePoint" />
+            <mxPoint x="352" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-reject" value="save(rejected request)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="510" as="sourcePoint" />
+            <mxPoint x="632" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-reject-ret" value="PartsRequest(REJECTED)" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="540" as="sourcePoint" />
+            <mxPoint x="88" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-move" value="recordMovement(ISSUE)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="610" as="sourcePoint" />
+            <mxPoint x="1192" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-save" value="save(request)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="650" as="sourcePoint" />
+            <mxPoint x="632" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-publish" value="publish(topic, event)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="700" as="sourcePoint" />
+            <mxPoint x="1472" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="im-return" value="PartsIssue" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="750" as="sourcePoint" />
+            <mxPoint x="88" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="The generic sequence models processRequest. A processed request returns before stock work. For an open request the service checks each line inside the loop, then commits either a rejection or an issue; the ledger and repository writes are followed by an at-least-once PartsRequestEvent." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1060" width="1730" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

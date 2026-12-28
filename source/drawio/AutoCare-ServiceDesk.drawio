@@ -1,0 +1,914 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="drawio" agent="AutoCare coursework" version="24.0.0" type="device" name="AutoCare-ServiceDesk">
+  <diagram id="sda-uc" name="Task 1(a) ServiceDesk 用例图 / Use Case Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="&lt;b&gt;AutoCare-ServiceDesk Subsystem&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCFCFD;strokeColor=#94A3B8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="60" width="950" height="960" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="Service Advisor&lt;br&gt;&lt;font style='font-size:9px'&gt;primary actor&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1;fillColor=#FFFFFF;strokeColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="160" y="430" width="70" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-login" value="Log In&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-SA-5&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="150" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-book" value="Manage Bookings&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-SA-1&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="260" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-assign" value="Assign Tasks to Mechanics&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-SA-2&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="370" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-comm" value="Communicate with Customers&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-SA-3&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="480" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-sched" value="Manage Service Schedule&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-SA-4&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="590" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-logout" value="Log Out&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;FR-SA-5&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="500" y="700" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-slot" value="Check Slot Availability&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="940" y="263" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-mech" value="Check Mechanic Availability&lt;br&gt;&lt;font style='font-size:9px' color='#92400E'&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B45309;fontSize=14;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="940" y="373" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-login" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-book" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-assign" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-assign">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-comm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-comm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-sched" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-sched">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-actor-uc-logout" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="actor" target="uc-logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-owner-uc-book" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="owner" target="uc-book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-owner-uc-comm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="owner" target="uc-comm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-ws-uc-assign" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="ws" target="uc-assign">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-ws-uc-mech" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;" edge="1" parent="1" source="ws" target="uc-mech">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-uc-book-uc-slot" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#B45309;fontColor=#B45309;fontSize=11;strokeWidth=1.3;" edge="1" parent="1" source="uc-book" target="uc-slot">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-uc-assign-uc-mech" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#B45309;fontColor=#B45309;fontSize=11;strokeWidth=1.3;" edge="1" parent="1" source="uc-assign" target="uc-mech">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="Vehicle Owner&lt;br&gt;&lt;font style='font-size:9px'&gt;«subsystem» AutoCare-Owner&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1;fillColor=#FFFFFF;strokeColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="160" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" value="Workshop&lt;br&gt;&lt;font style='font-size:9px'&gt;«subsystem» AutoCare-Workshop&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1;fillColor=#FFFFFF;strokeColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="420" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="All use cases require an advisor session (FR-SA-5). Manage Bookings includes Check Slot Availability; Assign Tasks to Mechanics includes Check Mechanic Availability." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="355" y="885" width="520" height="85" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sda-act" name="Task 1(b) ServiceDesk 活动图 / Activity Diagram - Assign Tasks to Mechanics">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane-adv" value="Service Advisor" style="swimlane;horizontal=0;startSize=46;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="1570" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-desk" value="AutoCare-ServiceDesk : Assignment Service" style="swimlane;horizontal=0;startSize=46;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="1570" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-ws" value="AutoCare-Workshop : Job Service" style="swimlane;horizontal=0;startSize=46;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="600" width="1570" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;html=1;aspect=fixed;fillColor=#111827;strokeColor=#111827;" vertex="1" parent="lane-adv">
+          <mxGeometry x="50" y="90" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="Select unassigned appointment" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-adv">
+          <mxGeometry x="110" y="50" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Review mechanic candidates" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-adv">
+          <mxGeometry x="560" y="50" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Select mechanic and priority" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-adv">
+          <mxGeometry x="860" y="50" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="View assignment confirmation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-adv">
+          <mxGeometry x="1260" y="50" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="final" value="" style="ellipse;html=1;aspect=fixed;fillColor=#111827;strokeColor=#111827;" vertex="1" parent="lane-adv">
+          <mxGeometry x="1540" y="70" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="Validate assignment request" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-desk">
+          <mxGeometry x="110" y="50" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="Valid?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;fontSize=11;fontColor=#92400E;" vertex="1" parent="lane-desk">
+          <mxGeometry x="410" y="50" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="Show validation error" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FEF2F2;strokeColor=#B91C1C;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-desk">
+          <mxGeometry x="110" y="170" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" value="Request mechanic candidates" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-desk">
+          <mxGeometry x="560" y="50" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" value="Create assignment" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-desk">
+          <mxGeometry x="910" y="50" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" value="Return available mechanics" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-ws">
+          <mxGeometry x="560" y="50" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="Accept?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;fontSize=11;fontColor=#92400E;" vertex="1" parent="lane-ws">
+          <mxGeometry x="860" y="50" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" value="Return conflict and&lt;br&gt;alternative mechanic" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FEF2F2;strokeColor=#B91C1C;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-ws">
+          <mxGeometry x="910" y="160" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" value="Create job and&lt;br&gt;acknowledge assignment" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontSize=13;fontColor=#111827;" vertex="1" parent="lane-ws">
+          <mxGeometry x="1210" y="50" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-req" value="&lt;u&gt;AssignmentRequest&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;appointmentId, vehicleId, priority&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-adv">
+          <mxGeometry x="410" y="170" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-query" value="&lt;u&gt;MechanicQuery&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;skills, date, bay&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-desk">
+          <mxGeometry x="560" y="210" width="220" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-cands" value="&lt;u&gt;MechanicCandidates&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;mechanicId, skills, load&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-ws">
+          <mxGeometry x="760" y="160" width="230" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-cmd" value="&lt;u&gt;AssignmentCommand&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;appointmentId, mechanicId&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-adv">
+          <mxGeometry x="860" y="170" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ob-conf" value="&lt;u&gt;AssignmentConfirmation&lt;/u&gt;&lt;br&gt;&lt;font style='font-size:8px'&gt;jobId, mechanic, startAt&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=10;fontColor=#4C1D95;align=center;verticalAlign=middle;" vertex="1" parent="lane-ws">
+          <mxGeometry x="1210" y="160" width="250" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="start" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a1" target="ob-req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-req" target="a5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a5" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="[invalid]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d1" target="a6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a6" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="[valid]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d1" target="a7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a7" target="ob-query">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-query" target="a9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a9" target="ob-cands">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-cands" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a3" target="ob-cmd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-cmd" target="a8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a8" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="[rejected]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d2" target="a10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a10" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="[accepted]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="d2" target="a12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a12" target="ob-conf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;strokeColor=#6D28D9;strokeWidth=1.2;fontSize=10;fontColor=#4C1D95;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ob-conf" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#374151;strokeWidth=1.2;fontSize=10;fontColor=#4B5563;" edge="1" parent="1" source="a4" target="final">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Precondition: the advisor is authenticated (FR-SA-5) and an unassigned appointment exists. The ServiceDesk assignment is the master record; the workshop job is created by the job service." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="80" y="900" width="1450" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sda-comp" name="Task 2(a) ServiceDesk 组件依赖图 / Component Dependency Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="&lt;b&gt;AutoCare-ServiceDesk Subsystem&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCFCFD;strokeColor=#94A3B8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="1110" height="930" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="«client»&lt;br&gt;&lt;b&gt;Advisor Client&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;service desk console&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="70" y="90" width="220" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="gw" value="«api gateway»&lt;br&gt;&lt;b&gt;ServiceDesk API Gateway&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;HTTPS / JSON / JWT&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="90" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="account" value="«microservice»&lt;br&gt;&lt;b&gt;Advisor Account Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;login / session / profile&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="300" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="appointment" value="«microservice»&lt;br&gt;&lt;b&gt;Appointment Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;bookings / service catalogue&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="scheduling" value="«microservice»&lt;br&gt;&lt;b&gt;Scheduling Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;capacity / slots / workload&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="740" y="300" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment" value="«microservice»&lt;br&gt;&lt;b&gt;Assignment Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;mechanic assignment / dispatch&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="400" y="530" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="comm" value="«microservice»&lt;br&gt;&lt;b&gt;Customer Communication Service&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;messages / notifications&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="740" y="530" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Owner&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;owner portal / notification inbox&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="240" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" value="«subsystem»&lt;br&gt;&lt;b&gt;AutoCare-Workshop&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;mechanics / jobs&lt;/font&gt;" style="shape=mxgraph.uml.component;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontSize=14;fontColor=#111827;verticalAlign=top;align=center;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="500" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="c-portal" value="«use» IPortal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="client" target="gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-account" value="«use» IAdvisorAccount" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="account">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-app" value="«use» IAppointments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="appointment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-sched" value="«use» ISchedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="scheduling">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-assign" value="«use» IAssignments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="assignment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-comm" value="«use» ICustomerMessaging" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="gw" target="comm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-app" value="«use» IAppointments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="owner" target="appointment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-sched" value="«use» ISchedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="owner" target="scheduling">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-assign" value="«use» IAssignments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ws" target="assignment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-ws" value="«use» IWorkshopAssignments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="assignment" target="ws">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c-sink" value="«use» INotificationSink" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="comm" target="owner">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-a" value="«use» IAppointments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="assignment" target="appointment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-s" value="«use» ISchedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="assignment" target="scheduling">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-c" value="«use» IAppointments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;dashed=1;strokeColor=#6B7280;strokeWidth=1.2;fontSize=10;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="comm" target="appointment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="The ServiceDesk owns the appointment and schedule master data. It calls the workshop for mechanic availability and assignment, and the owner subsystem for customer-message delivery." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="360" y="900" width="560" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="AutoCare-ServiceDesk-ucdoc" name="Task 1(a) ServiceDesk 用例目录 / Use Case Catalogue">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1230" pageHeight="414" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;AutoCare-ServiceDesk - Use Case Catalogue&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-30" value="&lt;b&gt;ID&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-90" value="&lt;b&gt;Use case&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="90" y="60" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-240" value="&lt;b&gt;Actor&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="240" y="60" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-390" value="&lt;b&gt;Goal and observable result&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="390" y="60" width="700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-1090" value="&lt;b&gt;Requirement&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="60" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c0" value="UC-S1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="90" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c1" value="Log In" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="90" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c2" value="Service Advisor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="90" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c3" value="Authenticate the advisor and bind the session to advisorId." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="90" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c4" value="FR-SA-5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="90" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c0" value="UC-S2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="124" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Manage Bookings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="124" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="Service Advisor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="124" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="Create, update, reschedule and cancel service appointments on behalf of owners." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="124" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c4" value="FR-SA-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="124" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c0" value="UC-S3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Assign Tasks to Mechanics" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="158" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="Service Advisor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="158" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Select an unassigned appointment, choose a qualified mechanic and dispatch the job to the workshop." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="158" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c4" value="FR-SA-2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="158" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c0" value="UC-S4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="192" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Communicate with Customers" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="192" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="Service Advisor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="192" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Send booking, status and delay messages to the vehicle owner's inbox." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="192" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c4" value="FR-SA-3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="192" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c0" value="UC-S5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="226" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Manage Service Schedule" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="226" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="Service Advisor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="226" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="View and adjust daily capacity, advisor workload, bays and working hours." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="226" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c4" value="FR-SA-4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="226" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c0" value="UC-S6" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="260" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c1" value="Log Out" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="260" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c2" value="Service Advisor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="260" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c3" value="Revoke the advisor session." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="260" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c4" value="FR-SA-5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="260" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c0" value="UC-S7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="294" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c1" value="Check Slot Availability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="294" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c2" value="ServiceDesk (included)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="294" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c3" value="Reusable sub-goal: evaluate calendar capacity for a requested service slot." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="294" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c4" value="FR-SA-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="294" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c0" value="UC-S8" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="328" width="60" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c1" value="Check Mechanic Availability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="90" y="328" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c2" value="Workshop (included)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="240" y="328" width="150" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c3" value="Reusable sub-goal: check skills, load and availability of mechanics." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="390" y="328" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c4" value="FR-SA-2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="328" width="110" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="AutoCare-ServiceDesk-ifdoc" name="Task 2(a) ServiceDesk 接口说明 / Interface Specification">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1430" pageHeight="424" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;AutoCare-ServiceDesk - Interface Specification&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-30" value="&lt;b&gt;Interface&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-150" value="&lt;b&gt;Provider → Consumer&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="150" y="60" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-350" value="&lt;b&gt;Methods and parameters&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="350" y="60" width="620" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h-970" value="&lt;b&gt;Semantics / returns / errors&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="970" y="60" width="430" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c0" value="IPortal" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="90" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c1" value="ServiceDesk API Gateway → Advisor Client" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="90" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c2" value="login(credentials)&lt;br&gt;createAppointment(request)&lt;br&gt;assignJob(appointmentId, mechanicId)&lt;br&gt;sendCustomerMessage(ownerId, template)&lt;br&gt;getDailySchedule(date)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="90" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c3" value="Single advisor-facing facade; validates JWT and injects advisorId." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="90" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c0" value="IAdvisorAccount" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="124" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Advisor Account Service → Gateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="124" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="login(credentials): AuthSession&lt;br&gt;logout(token): void&lt;br&gt;validateToken(token): TokenClaims&lt;br&gt;getProfile(advisorId): AdvisorProfile" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="124" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="Advisor identity, role and session contract." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="124" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c0" value="IAppointments" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="120" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Appointment Service → Gateway / Owner" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="158" width="200" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="createAppointment(request: AppointmentRequest): Appointment&lt;br&gt;rescheduleAppointment(appointmentId, newSlotId): Appointment&lt;br&gt;cancelAppointment(appointmentId, reason): CancellationResult&lt;br&gt;getAppointment(appointmentId): Appointment&lt;br&gt;getServiceCatalogue(): ServiceType[]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="158" width="620" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Master appointment and service catalogue. Errors: SLOT_TAKEN, CAPACITY_EXCEEDED, INVALID_STATE." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="158" width="430" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c0" value="ISchedule" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="202" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Scheduling Service → Gateway / Owner" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="202" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="checkAvailability(serviceTypeId, from, to): Slot[]&lt;br&gt;getDailySchedule(date): ScheduleView&lt;br&gt;blockSlot(slotId, reason): void&lt;br&gt;getCapacity(date): Capacity" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="202" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Calendar/capacity contract. Slot = slotId, date, startTime, endTime, advisorId, bayId." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="202" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c0" value="IAssignments" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="236" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Assignment Service → Gateway / Workshop" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="236" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="assignJob(appointmentId, mechanicId, priority): Assignment&lt;br&gt;reassignJob(assignmentId, newMechanicId): Assignment&lt;br&gt;getAssignment(assignmentId): Assignment&lt;br&gt;listUnassigned(): AppointmentSummary[]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="236" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="Owns the assignment decision and dispatch record. Errors: MECHANIC_UNAVAILABLE, SKILL_MISMATCH, ALREADY_ASSIGNED." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="236" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c0" value="ICustomerMessaging" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="270" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c1" value="Customer Communication Service → Gateway" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="270" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c2" value="sendMessage(ownerId, templateId, data): MessageReceipt&lt;br&gt;getConversation(ownerId, appointmentId): Message[]&lt;br&gt;listTemplates(): MessageTemplate[]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="270" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c3" value="Renders advisor messages and submits them to Owner's INotificationSink. Errors: OWNER_NOT_FOUND, TEMPLATE_NOT_FOUND." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="270" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c0" value="IWorkshopAssignments" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="304" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c1" value="AutoCare-Workshop → Assignment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="304" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c2" value="getMechanicCandidates(skills, date): MechanicCandidate[]&lt;br&gt;getMechanicAvailability(mechanicId, from, to): Availability&lt;br&gt;createJobAssignment(request): AssignmentAck" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="304" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c3" value="Required from Workshop: candidate mechanics, skills/load and job creation. Errors: NO_MECHANIC_AVAILABLE, WORKSHOP_UNAVAILABLE." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="304" width="430" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c0" value="INotificationSink" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="30" y="338" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c1" value="AutoCare-Owner → Communication" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="150" y="338" width="200" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c2" value="notifyOwner(request: OwnerNotificationRequest): NotificationReceipt" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="350" y="338" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c3" value="Required from Owner: deliver a customer message to the owner inbox and preferred channels. Errors: OWNER_NOT_FOUND, DUPLICATE_NOTIFICATION." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F5FA;strokeColor=#CBD5E1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="970" y="338" width="430" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="servicedesk-class" name="Task 3(a) ServiceDesk 类图 / Class Diagram - Assignment Service">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2500" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="asvc" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="430" width="700" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="asvc-title" value="&lt;b&gt;AssignmentService&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="asvc">
+          <mxGeometry x="0" y="0" width="700" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="asvc-attrs" value="- assignments: AssignmentRepository&lt;br&gt;- workshop: WorkshopAssignmentGateway&lt;br&gt;- appointments: AppointmentGateway&lt;br&gt;- schedule: ScheduleGateway&lt;br&gt;- clock: Clock" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="asvc">
+          <mxGeometry x="0" y="34" width="700" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="asvc-methods" value="+ listMechanicCandidates(appointmentId: AppointmentId, date: LocalDate): List&lt;MechanicCandidate&gt;&lt;br&gt;+ assignJob(request: AssignmentRequest): Assignment&lt;br&gt;+ reassignJob(assignmentId: AssignmentId, newMechanicId: MechanicId): Assignment&lt;br&gt;+ getAssignment(assignmentId: AssignmentId): Assignment&lt;br&gt;+ listUnassigned(): List&lt;AppointmentSummary&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="asvc">
+          <mxGeometry x="0" y="121" width="700" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="40" width="620" height="268" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-title" value="&lt;b&gt;Assignment&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="assignment">
+          <mxGeometry x="0" y="0" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-attrs" value="- assignmentId: AssignmentId&lt;br&gt;- appointmentId: AppointmentId&lt;br&gt;- vehicleId: VehicleId&lt;br&gt;- mechanicId: MechanicId&lt;br&gt;- priority: Priority&lt;br&gt;- status: AssignmentStatus&lt;br&gt;- advisorNote: String&lt;br&gt;- assignedAt: Instant&lt;br&gt;- version: int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="assignment">
+          <mxGeometry x="0" y="34" width="620" height="147" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-methods" value="+ reassign(newMechanicId: MechanicId): void&lt;br&gt;+ markDispatched(jobId: JobId): void&lt;br&gt;+ reject(reason: String): void&lt;br&gt;+ cancel(reason: String): void&lt;br&gt;+ toSummary(): AssignmentSummary" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="assignment">
+          <mxGeometry x="0" y="181" width="620" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="540" height="133" as="geometry" />
+        </mxCell>
+        <mxCell id="repo-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;AssignmentRepository&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="repo">
+          <mxGeometry x="0" y="0" width="540" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="repo-methods" value="+ findById(assignmentId: AssignmentId): Optional&lt;Assignment&gt;&lt;br&gt;+ findByAppointment(appointmentId: AppointmentId): Optional&lt;Assignment&gt;&lt;br&gt;+ save(assignment: Assignment): void&lt;br&gt;+ listUnassigned(): List&lt;AppointmentSummary&gt;&lt;br&gt;+ listActiveByMechanic(mechanicId: MechanicId): List&lt;Assignment&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="repo">
+          <mxGeometry x="0" y="46" width="540" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="wsgw" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="560" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="wsgw-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;WorkshopAssignmentGateway&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="wsgw">
+          <mxGeometry x="0" y="0" width="560" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="wsgw-methods" value="+ getMechanicCandidates(skills: Set&lt;Skill&gt;, date: LocalDate): List&lt;MechanicCandidate&gt;&lt;br&gt;+ getMechanicAvailability(mechanicId: MechanicId, from: Instant, to: Instant): Availability&lt;br&gt;+ createJobAssignment(request: AssignmentRequest): AssignmentAck" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="wsgw">
+          <mxGeometry x="0" y="46" width="560" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="appt" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="540" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="appt-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;AppointmentGateway&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="appt">
+          <mxGeometry x="0" y="0" width="540" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="appt-methods" value="+ getAppointment(appointmentId: AppointmentId): AppointmentSummary&lt;br&gt;+ markAssigned(appointmentId: AppointmentId, assignmentId: AssignmentId): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="appt">
+          <mxGeometry x="0" y="46" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="sched" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="960" width="540" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="sched-title" value="&lt;i&gt;&amp;#171;interface&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;ScheduleGateway&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#F5F3FF;strokeColor=#6D28D9;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="sched">
+          <mxGeometry x="0" y="0" width="540" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="sched-methods" value="+ getDailySchedule(date: LocalDate): ScheduleView&lt;br&gt;+ getCapacity(date: LocalDate): Capacity" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="sched">
+          <mxGeometry x="0" y="46" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="areq" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="380" width="480" height="133" as="geometry" />
+        </mxCell>
+        <mxCell id="areq-title" value="&lt;b&gt;AssignmentRequest&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="areq">
+          <mxGeometry x="0" y="0" width="480" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="areq-attrs" value="- appointmentId: AppointmentId&lt;br&gt;- mechanicId: MechanicId&lt;br&gt;- priority: Priority&lt;br&gt;- advisorNote: String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="areq">
+          <mxGeometry x="0" y="34" width="480" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="areq-methods" value="+ validate(): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="areq">
+          <mxGeometry x="0" y="106" width="480" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="cand" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="650" width="520" height="193" as="geometry" />
+        </mxCell>
+        <mxCell id="cand-title" value="&lt;b&gt;MechanicCandidate&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="cand">
+          <mxGeometry x="0" y="0" width="520" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="cand-attrs" value="- mechanicId: MechanicId&lt;br&gt;- name: String&lt;br&gt;- skills: Set&lt;Skill&gt;&lt;br&gt;- load: int&lt;br&gt;- capacity: int&lt;br&gt;- available: boolean" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="cand">
+          <mxGeometry x="0" y="34" width="520" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="cand-methods" value="+ isQualified(required: Set&lt;Skill&gt;): boolean&lt;br&gt;+ hasCapacity(): boolean&lt;br&gt;+ score(): int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="cand">
+          <mxGeometry x="0" y="136" width="520" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="aack" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="1010" width="480" height="133" as="geometry" />
+        </mxCell>
+        <mxCell id="aack-title" value="&lt;b&gt;AssignmentAck&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="aack">
+          <mxGeometry x="0" y="0" width="480" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="aack-attrs" value="- assignmentId: AssignmentId&lt;br&gt;- jobId: JobId&lt;br&gt;- acceptedAt: Instant&lt;br&gt;- status: AssignmentStatus" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="aack">
+          <mxGeometry x="0" y="34" width="480" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="aack-methods" value="+ summary(): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FFFFFF;strokeColor=#94A3B8;" vertex="1" parent="aack">
+          <mxGeometry x="0" y="106" width="480" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="astatus" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="1320" width="420" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="astatus-title" value="&lt;i&gt;&amp;#171;enumeration&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;AssignmentStatus&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="astatus">
+          <mxGeometry x="0" y="0" width="420" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="astatus-values" value="ACTIVE&lt;br&gt;REASSIGNED&lt;br&gt;DISPATCHED&lt;br&gt;REJECTED&lt;br&gt;CANCELLED" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FEFCE8;strokeColor=#A16207;" vertex="1" parent="astatus">
+          <mxGeometry x="0" y="46" width="420" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="priority" value="" style="group;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2220" y="1320" width="250" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-title" value="&lt;i&gt;&amp;#171;enumeration&amp;#187;&lt;/i&gt;&lt;br&gt;&lt;b&gt;Priority&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontColor=#111827;fontSize=13;fontStyle=1;" vertex="1" parent="priority">
+          <mxGeometry x="0" y="0" width="250" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-values" value="LOW&lt;br&gt;NORMAL&lt;br&gt;HIGH&lt;br&gt;URGENT" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;fontSize=10;fontColor=#111827;fillColor=#FEFCE8;strokeColor=#A16207;" vertex="1" parent="priority">
+          <mxGeometry x="0" y="46" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s-svc-repo" value="assignments 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-svc-ws" value="workshop 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="wsgw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-svc-appt" value="appointments 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="appt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-svc-sched" value="schedule 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="sched">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-svc-assignment" value="manages 1 → *" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="assignment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-repo-assignment" value="stores 1 → *" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="repo" target="assignment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-assignment-status" value="status 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="assignment" target="astatus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s-assignment-priority" value="priority 1" style="endArrow=none;html=1;rounded=0;strokeColor=#374151;strokeWidth=1.2;fontSize=9;fontColor=#374151;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="assignment" target="priority">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-areq" value="«uses»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="areq">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-cand" value="«returns»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="cand">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-svc-aack" value="«returns»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="asvc" target="aack">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-aack-status" value="«status»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="aack" target="astatus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-areq-priority" value="«uses»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="areq" target="priority">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-cand-skill" value="«uses skills»" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=9;fontColor=#6B7280;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cand" target="wsgw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="AssignmentService implements the provided IAssignments operations (Section 4.5.3). Assignment is the dispatch aggregate; AssignmentRequest, MechanicCandidate and AssignmentAck are value objects. The ServiceDesk owns the assignment decision; the Workshop gateway creates the job in the workshop subsystem." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1690" width="2400" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="servicedesk-seq" name="Task 3(b) ServiceDesk 序列图 / Sequence Diagram - Assign Tasks to Mechanics">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" value=":Advisor Client" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="40" width="180" height="950" as="geometry" />
+        </mxCell>
+        <mxCell id="svc" value=":AssignmentService" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="270" y="40" width="180" height="950" as="geometry" />
+        </mxCell>
+        <mxCell id="appt" value=":AppointmentGateway" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="40" width="180" height="950" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" value=":WorkshopAssignmentGateway" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="40" width="180" height="950" as="geometry" />
+        </mxCell>
+        <mxCell id="sched" value=":ScheduleGateway" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="40" width="180" height="950" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value=":AssignmentRepository" style="shape=umlLifeline;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#1D4ED8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="40" width="180" height="950" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-svc" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="354" y="150" width="12" height="760" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-appt" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="634" y="180" width="12" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-ws" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="904" y="240" width="12" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-sched" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="1164" y="470" width="12" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-repo" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4B5563;" vertex="1" parent="1">
+          <mxGeometry x="1444" y="690" width="12" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sf-cand" value="alt [no candidates]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=200;height=34;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=3;fillColor=none;strokeColor=#1D4ED8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="330" width="1730" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="sf-cand-sep" value="" style="shape=line;strokeWidth=1;strokeColor=#94A3B8;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="400" as="sourcePoint" />
+            <mxPoint x="1750" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sg-have" value="[candidates found]" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontColor=#1D4ED8;" vertex="1" parent="1">
+          <mxGeometry x="35" y="406" width="330" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sf-accept" value="alt [workshop rejects]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=200;height=34;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=3;fillColor=none;strokeColor=#1D4ED8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="45" y="560" width="1680" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="sf-accept-sep" value="" style="shape=line;strokeWidth=1;strokeColor=#94A3B8;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="650" as="sourcePoint" />
+            <mxPoint x="1725" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sg-valid" value="[accepted]" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontColor=#1D4ED8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="656" width="330" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sm-list" value="listMechanicCandidates(appointmentId, date)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="88" y="140" as="sourcePoint" />
+            <mxPoint x="352" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-get" value="getAppointment(appointmentId)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="175" as="sourcePoint" />
+            <mxPoint x="632" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-get-ret" value="AppointmentSummary" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="205" as="sourcePoint" />
+            <mxPoint x="352" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-cands" value="getMechanicCandidates(skills, date)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="240" as="sourcePoint" />
+            <mxPoint x="902" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-cands-ret" value="MechanicCandidate[]" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="918" y="270" as="sourcePoint" />
+            <mxPoint x="352" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-list-ret" value="MechanicCandidate[]" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="305" as="sourcePoint" />
+            <mxPoint x="88" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-none" value="NO_MECHANIC_AVAILABLE" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="370" as="sourcePoint" />
+            <mxPoint x="88" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-assign" value="assignJob(request)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="88" y="445" as="sourcePoint" />
+            <mxPoint x="352" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-cap" value="getCapacity(date)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="480" as="sourcePoint" />
+            <mxPoint x="1162" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-cap-ret" value="Capacity" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1178" y="510" as="sourcePoint" />
+            <mxPoint x="352" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-create" value="createJobAssignment(request)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="540" as="sourcePoint" />
+            <mxPoint x="902" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-reject" value="AssignmentAck(REJECTED)" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="918" y="605" as="sourcePoint" />
+            <mxPoint x="352" y="605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-reject-ret" value="MECHANIC_UNAVAILABLE" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="630" as="sourcePoint" />
+            <mxPoint x="88" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-accept" value="AssignmentAck(ACCEPTED)" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="918" y="695" as="sourcePoint" />
+            <mxPoint x="352" y="695" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-save" value="save(assignment)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="730" as="sourcePoint" />
+            <mxPoint x="1442" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-mark" value="markAssigned(appointmentId, assignmentId)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#111827;strokeWidth=1.2;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="368" y="775" as="sourcePoint" />
+            <mxPoint x="632" y="775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sm-return" value="Assignment" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#6B7280;strokeWidth=1.1;fontSize=10;fontColor=#4B5563;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="830" as="sourcePoint" />
+            <mxPoint x="88" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="The generic sequence models the assignJob operation after candidate selection. The no-candidate branch returns before any write; the workshop rejection branch leaves the assignment record unsaved. The ServiceDesk assignment is the dispatch master and the Workshop gateway creates the job." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFFBEB;strokeColor=#D97706;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="990" width="1730" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
