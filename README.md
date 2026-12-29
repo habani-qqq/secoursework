@@ -25,13 +25,16 @@ The six required PDFs are in `submission/`:
 
 ## Project evidence
 
-- `source/drawio/` — editable draw.io diagrams. The individual Task 2(a) diagrams use dependence-relation notation; the whole-system Task 2(b) diagram uses lollipop notation.
-- `source/figures/` — exported images of every draw.io page. These are the actual images used in the reports.
-- `source/docx/` — editable Word covers, reports and TeamPart.
+- `source/drawio/` — editable draw.io diagrams for Owner, Workshop, Inventory and the whole system. The individual Task 2(a) diagrams use dependence-relation notation; the whole-system Task 2(b) diagram uses lollipop notation. The ServiceDesk final report was supplied by 202318020116 as a PDF; editable draw.io source for that member was not supplied.
+- `source/figures/` — exported images of the available draw.io pages for Owner, Workshop, Inventory and the whole system.
+- `source/docx/` — editable Word covers, reports and TeamPart for the available sources. ServiceDesk source was not supplied; the final ServiceDesk report is the 14-page PDF in `submission/`.
 - `Task0_Evidence/` — project management scheme, weekly meeting agendas and minutes, and contribution matrix.
-
-The same project is also recorded at `https://gitee.com/Vergi/se-coursework`.
 
 ## Meeting schedule
 
 The Task 0 records use the weekly Wednesday 15:00–16:00 meeting cadence, from 2026-09-30 to 2026-12-09. See `Task0_Evidence/Task0_Project_Management_Scheme.pdf` and the weekly agenda/minute files.
+
+
+## ServiceDesk final report
+
+The `submission/Member_G05_202318020116.pdf` file is the 12-page report supplied by 202318020116, with a two-page addendum (References and AI Declaration Section) and page numbers; it is 14 pages in total. Its Task 1(b) use case is Manage Bookings and its Task 3 component is SD-TaskAssignment / TaskAssignmentService. The TeamPart mapping table and the 2026-10-07 Task 0 minutes have been updated consistently.
