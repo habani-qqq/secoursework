@@ -25,9 +25,9 @@ The six required PDFs are in `submission/`:
 
 ## Project evidence
 
-- `source/drawio/` — editable draw.io diagrams for Owner, Workshop, Inventory and the whole system. The individual Task 2(a) diagrams use dependence-relation notation; the whole-system Task 2(b) diagram uses lollipop notation. The ServiceDesk final report was supplied by 202318020116 as a PDF; editable draw.io source for that member was not supplied.
+- `source/drawio/` — editable draw.io diagrams for Owner, Workshop, Inventory and the whole system. The individual Task 2(a) diagrams use dependence-relation notation; the whole-system Task 2(b) diagram uses lollipop notation. ServiceDesk diagrams were hand-drawn by 202318020116 and are not draw.io files; that member supplied his final report as a PDF.
 - `source/figures/` — exported images of the available draw.io pages for Owner, Workshop, Inventory and the whole system.
-- `source/docx/` — editable Word covers, reports and TeamPart for the available sources. ServiceDesk source was not supplied; the final ServiceDesk report is the 14-page PDF in `submission/`.
+- `source/docx/` — editable Word covers, reports and TeamPart for the available sources. ServiceDesk diagrams were hand-drawn by 202318020116; the final ServiceDesk report is the 14-page PDF in `submission/`.
 - `Task0_Evidence/` — project management scheme, weekly meeting agendas and minutes, and contribution matrix.
 
 ## Meeting schedule
