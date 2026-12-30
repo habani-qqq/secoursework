@@ -28,7 +28,7 @@ The six required PDFs are in `submission/`:
 
 - `source/drawio/` — editable draw.io diagrams for Owner, Workshop, Inventory and the whole system. The individual Task 2(a) diagrams use dependence-relation notation; the whole-system Task 2(b) diagram uses lollipop notation.
 - `source/figures/` — exported images of the available draw.io pages for Owner, Workshop, Inventory and the whole system.
-- `source/docx/` — editable Word covers, reports and TeamPart.
+- `source/docx/` — editable Word covers, reports and TeamPart. Tom's ServiceDesk Word is a page-image copy of his final PDF; his hand-drawn originals remain his source.
 - `Task0_Evidence/` — project management scheme, weekly meeting agendas and minutes, and contribution matrix.
 
 ## ServiceDesk final report
