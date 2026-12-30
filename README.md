@@ -33,7 +33,7 @@ The six required PDFs are in `submission/`:
 
 ## ServiceDesk final report
 
-`submission/Member_G05_202318020116.pdf` is the 12-page report supplied by 202318020116, with a two-page addendum (References and AI Declaration Section) and page numbers; it is 14 pages in total. Its Task 1(b) use case is Manage Bookings and its Task 3 component is SD-TaskAssignment / TaskAssignmentService. The diagrams in his report were hand-drawn by him, not produced in draw.io.
+`submission/Member_G05_202318020116.pdf` is the 12-page report supplied by 202318020116, with a two-page addendum (References and AI Declaration Section) and page numbers; it is 14 pages in total. Its Task 1(b) use case is Manage Bookings and its Task 3 component is SD-TaskAssignment / TaskAssignmentService. The diagrams in his report were hand-drawn by him, not produced in draw.io. His AI declaration is specific to his individual report and records his use of DouBao for UML concepts, report structure, consistency checks and proofreading.
 
 ## Meeting schedule
 
