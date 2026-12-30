@@ -1,6 +1,6 @@
 # Task 0 evidence — Group 05
 
-This folder contains the Task 0 record for the AutoCare group project. The coursework was completed collaboratively by the three Group 05 students: 202318020104, 20221802032 and 202318020116. Student 20221802032 additionally covered AutoCare-Workshop and AutoCare-Inventory.
+This folder contains the Task 0 record for the AutoCare group project. The coursework was completed collaboratively by the four Group 05 students: 202318020104, 202318010116, 202318020116 and 20221802032. Each student is responsible for one AutoCare subsystem.
 
 - `Task0_Project_Management_Scheme.docx` — roles, work plan, collaboration, version-control practice, quality management and risk register.
 - `meeting_agendas/` — one agenda for each weekly meeting.
